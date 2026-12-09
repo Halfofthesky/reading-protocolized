@@ -1,0 +1,132 @@
+{
+ "skill_name": "reading-protocolized",
+ "title": "Reading, protocolized",
+ "coexistence": "If another edition of *Reading, protocolized* is also installed, use only one of them, the one that contains the methods the question needs, and run the intake once.",
+ "family_order": [
+  "cda",
+  "narrative",
+  "metaphor"
+ ],
+ "families": {
+  "cda": {
+   "label": "critical discourse analysis (CDA)",
+   "scripts": [
+    "monogloss.py",
+    "eng_candidates.py",
+    "dha_candidates.py"
+   ],
+   "schemas": [
+    "SA.json",
+    "SACT.json",
+    "TR.json",
+    "AP-ATT.json",
+    "AP-ENG.json",
+    "LG.json",
+    "DHA.json",
+    "markers-ru.json",
+    "markers-en.json"
+   ]
+  },
+  "narrative": {
+   "label": "narrative analysis",
+   "scripts": [
+    "foc_types.py",
+    "foc_ideo.py"
+   ],
+   "schemas": [
+    "SPR.json",
+    "FOC.json",
+    "GEN.json",
+    "LW.json"
+   ]
+  },
+  "metaphor": {
+   "label": "conceptual metaphor analysis",
+   "scripts": [
+    "cm_summary.py",
+    "group_agreement.py",
+    "fill_groups.py"
+   ],
+   "schemas": [
+    "CM.json"
+   ]
+  }
+ },
+ "common": {
+  "scripts": [
+   "ta_common.py",
+   "ta_locate.py",
+   "build_tables.py",
+   "presence.py",
+   "uncovered.py",
+   "agreement.py",
+   "validate.py",
+   "counts.py",
+   "render_appendix.py"
+  ],
+  "schemas": []
+ },
+ "editions": {
+  "full": {
+   "name": "reading-protocolized",
+   "families": [
+    "cda",
+    "narrative",
+    "metaphor"
+   ],
+   "description": "Text analysis by protocol, EN/RU - critical discourse analysis, narrative analysis, conceptual metaphor. Gives the overall picture as a basis for manual work. Use to analyse, code or compare texts.",
+   "file": "reading-protocolized.skill"
+  },
+  "cda": {
+   "name": "reading-protocolized-cda",
+   "families": [
+    "cda"
+   ],
+   "description": "Critical discourse analysis by protocol, EN/RU - social actors, transitivity, appraisal, legitimation, DHA. Gives the overall picture as a basis for manual work. Use to analyse, code or compare texts.",
+   "file": "reading-protocolized-cda.skill"
+  },
+  "narrative": {
+   "name": "reading-protocolized-narrative",
+   "families": [
+    "narrative"
+   ],
+   "description": "Narrative analysis by protocol, EN/RU - speech and thought presentation, point of view, narrative time, Labov. Gives the overall picture as a basis for manual work. Use to analyse or code texts.",
+   "file": "reading-protocolized-narrative.skill"
+  },
+  "metaphor": {
+   "name": "reading-protocolized-metaphor",
+   "families": [
+    "metaphor"
+   ],
+   "description": "Conceptual metaphor analysis by protocol, EN/RU - source domains, targets, personification, evaluation. Gives the overall picture as a basis for manual work. Use to analyse, code or compare texts.",
+   "file": "reading-protocolized-metaphor.skill"
+  },
+  "cda-narrative": {
+   "name": "reading-protocolized-cda-narrative",
+   "families": [
+    "cda",
+    "narrative"
+   ],
+   "description": "Text analysis by protocol, EN/RU - critical discourse analysis and narrative analysis. Gives the overall picture as a basis for manual work. Use to analyse, code or compare texts.",
+   "file": "reading-protocolized-cda-narrative.skill"
+  },
+  "cda-metaphor": {
+   "name": "reading-protocolized-cda-metaphor",
+   "families": [
+    "cda",
+    "metaphor"
+   ],
+   "description": "Text analysis by protocol, EN/RU - critical discourse analysis and conceptual metaphor. Gives the overall picture as a basis for manual work. Use to analyse, code or compare texts.",
+   "file": "reading-protocolized-cda-metaphor.skill"
+  },
+  "narrative-metaphor": {
+   "name": "reading-protocolized-narrative-metaphor",
+   "families": [
+    "narrative",
+    "metaphor"
+   ],
+   "description": "Text analysis by protocol, EN/RU - narrative analysis and conceptual metaphor. Gives the overall picture as a basis for manual work. Use to analyse, code or compare texts.",
+   "file": "reading-protocolized-narrative-metaphor.skill"
+  }
+ }
+}
