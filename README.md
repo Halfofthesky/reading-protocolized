@@ -38,7 +38,7 @@ Each version of the skill is released in two forms: a `.zip` archive and a `.ski
 |---|---|
 | Claude (web and apps) | Customize → Skills → '+' → Create skill → Upload a skill; in the updated interface, Plugins → Add → Upload plugin |
 | Claude Code | unzip the archive into `~/.claude/skills/` (on Windows, `C:\Users\<name>\.claude\skills\`): this creates a folder named after the skill (for example, `reading-protocolized`) with `SKILL.md` and the rest of its files |
-| Codex (OpenAI) | unzip the archive into `~/.agents/skills/` (on Windows, `C:\Users\<name>\.agents\skills\`): this creates a folder named after the skill (for example, `reading-protocolized`) with `SKILL.md` and the rest of its files. Codex finds the skill by itself; if it doesn't, restart Codex |
+| Codex (OpenAI) | unzip the archive into `~/.agents/skills/` (on Windows, `C:\Users\<name>\.agents\skills\`): this creates a folder named after the skill (for example, `reading-protocolized`) with `SKILL.md` and the rest of its files. Codex finds the skill by itself; if it doesn't, restart Codex. Or type `$skill-installer` in Codex and ask it to install the skill from `https://github.com/Halfofthesky/reading-protocolized/tree/main/skills/reading-protocolized` (for another version, replace the last part of the address with its name) |
 | Gemini (web and apps) | Customize (if you don't see it, click More first) → Skills → Create → Upload → choose the `.zip` → check the description and instructions → Create |
 
 If the upload window does not accept a `.skill` file, upload the same skill as a `.zip`.

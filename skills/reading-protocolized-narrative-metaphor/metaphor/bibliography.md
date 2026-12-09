@@ -1,0 +1,23 @@
+### 12. References
+
+- Badryzlova, Y., Shekhtman, N., Isaeva, Y. & Kerimov, R. (2013). Annotating a Russian corpus of conceptual metaphor: a bottom-up approach. *Proceedings of the First Workshop on Metaphor in NLP*, 77–86.
+- Баранов А. Н., Караулов Ю. Н. (1994). *Словарь русских политических метафор*. М. (cited after Чудинов 2001: 179).
+- Баранов А. Н., Михайлова О. В., Сатаров Г. А., Шипова Е. А. (2004). *Политический дискурс: методы анализа тематической структуры и метафорики*. М.: Фонд ИНДЕМ.
+- Будаев Э. В., Чудинов А. П. (2008). *Метафора в политическом интердискурсе*. Екатеринбург.
+- Cameron, L. & Maslen, R. (Eds.) (2010). *Metaphor Analysis: Research Practice in Applied Linguistics, Social Sciences and the Humanities*. London: Equinox.
+- Charteris-Black, J. (2004). *Corpus Approaches to Critical Metaphor Analysis*. Basingstoke: Palgrave Macmillan.
+- Чудинов А. П. (2001). *Россия в метафорическом зеркале: когнитивное исследование политической метафоры (1991–2000)*. Екатеринбург.
+- Grady, J. (1997). *Foundations of Meaning: Primary Metaphors and Primary Scenes*. PhD dissertation, University of California, Berkeley.
+- Kövecses, Z. (2010). *Metaphor: A Practical Introduction* (2nd ed.). Oxford University Press.
+- Lakoff, G. & Johnson, M. (1980). *Metaphors We Live By*. University of Chicago Press.
+- Lakoff, G. & Johnson, M. (1999). *Philosophy in the Flesh*. Basic Books.
+- Cameron, L., Low, G. & Maslen, R. (2010). Finding systematicity in metaphor use. In Cameron & Maslen (Eds.), 116–146.
+- Hubert, L. & Arabie, P. (1985). Comparing partitions. *Journal of Classification* 2, 193–218.
+- Low, G. & Todd, Z. (2010). Good practice in metaphor analysis: guidelines and pitfalls. In Cameron & Maslen (Eds.), 217–229.
+- Maslen, R. (2010). Working with large amounts of metaphor data. In Cameron & Maslen (Eds.), 180–194.
+- Musolff, A. (2016). *Political Metaphor Analysis: Discourse and Scenarios*. London: Bloomsbury.
+- Newmark, P. (1981). *Approaches to Translation*. Oxford: Pergamon.
+- Pragglejaz Group (2007). MIP: A method for identifying metaphorically used words in discourse. *Metaphor and Symbol* 22(1), 1–39.
+- Schäffner, C. (2004). Metaphor and translation: some implications of a cognitive approach. *Journal of Pragmatics* 36, 1253–1269.
+- Steen, G. J., Dorst, A. G., Herrmann, J. B., Kaal, A. A., Krennmayr, T. & Pasma, T. (2010). *A Method for Linguistic Metaphor Identification: From MIP to MIPVU*. Amsterdam: John Benjamins.
+- Toury, G. (1995). *Descriptive Translation Studies and Beyond*. Amsterdam: John Benjamins.

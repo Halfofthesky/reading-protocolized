@@ -1,0 +1,357 @@
+{
+ "table": "DHA",
+ "family": "cda",
+ "module_file": "cda/DHA.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "strategy",
+  "device",
+  "referent",
+  "topos",
+  "presentation",
+  "voice",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "strategy": {
+   "kind": "closed",
+   "values": [
+    "NOMINATION",
+    "PREDICATION",
+    "ARGUMENTATION",
+    "PERSPECTIVISATION",
+    "INTENSIFICATION",
+    "MITIGATION"
+   ]
+  },
+  "device": {
+   "kind": "closed",
+   "values": [
+    "MEMBERSHIP_CATEGORY",
+    "DEICTIC",
+    "ANTHROPONYM",
+    "METAPHOR",
+    "METONYMY",
+    "SYNECDOCHE",
+    "PROCESS_NOUN",
+    "EVALUATIVE_ATTRIBUTE",
+    "EXPLICIT_PREDICATE",
+    "COLLOCATION",
+    "COMPARISON",
+    "ALLUSION",
+    "IMPLICATURE",
+    "TOPOS",
+    "FALLACY",
+    "DIRECT_SPEECH",
+    "INDIRECT_SPEECH",
+    "FREE_INDIRECT",
+    "QUOTATION_MARKS",
+    "DISCOURSE_MARKER",
+    "DIMINUTIVE_AUGMENTATIVE",
+    "PARTICLE",
+    "MODAL",
+    "HEDGE",
+    "HYPERBOLE",
+    "LITOTES",
+    "INDIRECT_SPEECH_ACT",
+    "VAGUE_EXPRESSION",
+    "VERB_OF_SAYING_FEELING",
+    "DEGREE"
+   ],
+   "depends_on": "strategy",
+   "by": {
+    "NOMINATION": [
+     "MEMBERSHIP_CATEGORY",
+     "DEICTIC",
+     "ANTHROPONYM",
+     "METAPHOR",
+     "METONYMY",
+     "SYNECDOCHE",
+     "PROCESS_NOUN"
+    ],
+    "PREDICATION": [
+     "EVALUATIVE_ATTRIBUTE",
+     "EXPLICIT_PREDICATE",
+     "COLLOCATION",
+     "COMPARISON",
+     "ALLUSION",
+     "IMPLICATURE"
+    ],
+    "ARGUMENTATION": [
+     "TOPOS",
+     "FALLACY"
+    ],
+    "PERSPECTIVISATION": [
+     "DEICTIC",
+     "DIRECT_SPEECH",
+     "INDIRECT_SPEECH",
+     "FREE_INDIRECT",
+     "QUOTATION_MARKS",
+     "DISCOURSE_MARKER"
+    ],
+    "INTENSIFICATION": [
+     "DIMINUTIVE_AUGMENTATIVE",
+     "PARTICLE",
+     "MODAL",
+     "HEDGE",
+     "HYPERBOLE",
+     "LITOTES",
+     "INDIRECT_SPEECH_ACT",
+     "VAGUE_EXPRESSION",
+     "VERB_OF_SAYING_FEELING",
+     "DEGREE"
+    ],
+    "MITIGATION": [
+     "DIMINUTIVE_AUGMENTATIVE",
+     "PARTICLE",
+     "MODAL",
+     "HEDGE",
+     "HYPERBOLE",
+     "LITOTES",
+     "INDIRECT_SPEECH_ACT",
+     "VAGUE_EXPRESSION",
+     "VERB_OF_SAYING_FEELING",
+     "DEGREE"
+    ]
+   },
+   "otherwise": "empty"
+  },
+  "referent": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "actor or object inventory ID"
+  },
+  "topos": {
+   "kind": "closed",
+   "values": [
+    "USEFULNESS",
+    "USELESSNESS",
+    "DEFINITION",
+    "DANGER",
+    "HUMANITARIANISM",
+    "JUSTICE",
+    "RESPONSIBILITY",
+    "BURDENING",
+    "FINANCES",
+    "REALITY",
+    "NUMBERS",
+    "LAW",
+    "HISTORY",
+    "CULTURE",
+    "ABUSE"
+   ],
+   "depends_on": "strategy",
+   "by": {
+    "ARGUMENTATION": [
+     "USEFULNESS",
+     "USELESSNESS",
+     "DEFINITION",
+     "DANGER",
+     "HUMANITARIANISM",
+     "JUSTICE",
+     "RESPONSIBILITY",
+     "BURDENING",
+     "FINANCES",
+     "REALITY",
+     "NUMBERS",
+     "LAW",
+     "HISTORY",
+     "CULTURE",
+     "ABUSE"
+    ]
+   },
+   "otherwise": "empty"
+  },
+  "presentation": {
+   "kind": "closed",
+   "values": [
+    "POS_SELF",
+    "NEG_SELF",
+    "POS_INTERNAL",
+    "NEG_INTERNAL",
+    "POS_OTHER",
+    "NEG_OTHER",
+    "NA"
+   ]
+  },
+  "voice": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "AUTHOR or actor ID"
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "candidates": {
+  "disposition": "strategy",
+  "not_value": "NOT_UNIT",
+  "columns": [
+   "marker",
+   "cand"
+  ],
+  "script": "dha_candidates.py"
+ },
+ "id_columns": [
+  "referent",
+  "voice"
+ ],
+ "positional": [
+  "strategy",
+  "device",
+  "topos",
+  "presentation"
+ ],
+ "aliases": {
+  "strategy": {
+   "n": "NOMINATION",
+   "p": "PREDICATION",
+   "a": "ARGUMENTATION",
+   "pe": "PERSPECTIVISATION",
+   "i": "INTENSIFICATION",
+   "m": "MITIGATION"
+  },
+  "device": {
+   "mc": "MEMBERSHIP_CATEGORY",
+   "d": "DEICTIC",
+   "a": "ANTHROPONYM",
+   "m": "METAPHOR",
+   "me": "METONYMY",
+   "s": "SYNECDOCHE",
+   "pn": "PROCESS_NOUN",
+   "ea": "EVALUATIVE_ATTRIBUTE",
+   "ep": "EXPLICIT_PREDICATE",
+   "c": "COLLOCATION",
+   "co": "COMPARISON",
+   "al": "ALLUSION",
+   "i": "IMPLICATURE",
+   "t": "TOPOS",
+   "f": "FALLACY",
+   "ds": "DIRECT_SPEECH",
+   "is": "INDIRECT_SPEECH",
+   "fi": "FREE_INDIRECT",
+   "qm": "QUOTATION_MARKS",
+   "dm": "DISCOURSE_MARKER",
+   "da": "DIMINUTIVE_AUGMENTATIVE",
+   "p": "PARTICLE",
+   "mo": "MODAL",
+   "h": "HEDGE",
+   "hy": "HYPERBOLE",
+   "l": "LITOTES",
+   "isa": "INDIRECT_SPEECH_ACT",
+   "ve": "VAGUE_EXPRESSION",
+   "vosf": "VERB_OF_SAYING_FEELING",
+   "dg": "DEGREE"
+  },
+  "topos": {
+   "law": "LAW",
+   "u": "USEFULNESS",
+   "us": "USELESSNESS",
+   "d": "DEFINITION",
+   "da": "DANGER",
+   "h": "HUMANITARIANISM",
+   "j": "JUSTICE",
+   "r": "RESPONSIBILITY",
+   "b": "BURDENING",
+   "f": "FINANCES",
+   "re": "REALITY",
+   "n": "NUMBERS",
+   "hi": "HISTORY",
+   "c": "CULTURE",
+   "a": "ABUSE"
+  },
+  "presentation": {
+   "na": "NA",
+   "ps": "POS_SELF",
+   "ns": "NEG_SELF",
+   "pi": "POS_INTERNAL",
+   "ni": "NEG_INTERNAL",
+   "po": "POS_OTHER",
+   "no": "NEG_OTHER"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "presentation"
+   ]
+  },
+  {
+   "columns": [
+    "referent",
+    "presentation"
+   ]
+  },
+  {
+   "columns": [
+    "referent",
+    "topos"
+   ]
+  },
+  {
+   "columns": [
+    "strategy",
+    "device"
+   ]
+  },
+  {
+   "columns": [
+    "voice"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

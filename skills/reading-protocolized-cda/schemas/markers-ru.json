@@ -1,0 +1,1043 @@
+{
+ "language": "ru",
+ "what": "Marker lexicon of the candidate scripts (eng_candidates.py for AP-ENG, dha_candidates.py for DHA). Each entry is a form written once, with every use: the module, the code the module's list gives it, and the item as the list in the module file writes it (`listed`; cda/AP.md, table of Engagement markers; cda/DHA.md, DHA.3 word lists). match: word = one word; phrase = consecutive words; stem = consecutive words, the last one only begun (every form); regex = a pattern on the lowercased sentence (ё as е); punct: '?' = every question mark, 'quotes' = every pair of quotation marks. A new language is a new file of this kind.",
+ "entries": [
+  {
+   "form": "не",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "не"
+    }
+   ]
+  },
+  {
+   "form": "нет",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "нет"
+    }
+   ]
+  },
+  {
+   "form": "никогда",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "никогда"
+    }
+   ]
+  },
+  {
+   "form": "отнюдь не",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "отнюдь не"
+    }
+   ]
+  },
+  {
+   "form": "вовсе не",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "вовсе не"
+    }
+   ]
+  },
+  {
+   "form": "но",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "но"
+    }
+   ]
+  },
+  {
+   "form": "однако",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "однако"
+    }
+   ]
+  },
+  {
+   "form": "тем не менее",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "тем не менее"
+    }
+   ]
+  },
+  {
+   "form": "хотя",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "хотя"
+    }
+   ]
+  },
+  {
+   "form": "даже",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "даже"
+    },
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "даже"
+    }
+   ]
+  },
+  {
+   "form": "лишь",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "лишь"
+    },
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "лишь"
+    }
+   ]
+  },
+  {
+   "form": "только",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "только"
+    },
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "только"
+    }
+   ]
+  },
+  {
+   "form": "всего лишь",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "всего лишь"
+    },
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "всего лишь"
+    }
+   ]
+  },
+  {
+   "form": "исключительно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "исключительно"
+    }
+   ]
+  },
+  {
+   "form": "все же",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "всё же"
+    }
+   ]
+  },
+  {
+   "form": "на самом деле",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "на самом деле"
+    }
+   ]
+  },
+  {
+   "form": "конечно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "конечно"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "конечно"
+    }
+   ]
+  },
+  {
+   "form": "разумеется",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "разумеется"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "разумеется"
+    }
+   ]
+  },
+  {
+   "form": "естественно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "естественно"
+    }
+   ]
+  },
+  {
+   "form": "безусловно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "безусловно"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "безусловно"
+    }
+   ]
+  },
+  {
+   "form": "действительно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "действительно"
+    }
+   ]
+  },
+  {
+   "form": "?",
+   "match": "punct",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "наводящие вопросы"
+    },
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "экспозиционные вопросы"
+    }
+   ]
+  },
+  {
+   "form": "следует подчеркнуть",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "следует подчеркнуть"
+    }
+   ]
+  },
+  {
+   "form": "факт остается фактом",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "факт остаётся фактом"
+    }
+   ]
+  },
+  {
+   "form": "совершенно ясно",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "совершенно ясно"
+    }
+   ]
+  },
+  {
+   "form": "нельзя не признать",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "нельзя не признать"
+    }
+   ]
+  },
+  {
+   "form": "\\bпоказ(ал|ала|али|ало|ывает|ывают|ано|аны)\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "X показал"
+    }
+   ]
+  },
+  {
+   "form": "доказ",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "доказал"
+    }
+   ]
+  },
+  {
+   "form": "подтвержд",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "подтверждает"
+    }
+   ]
+  },
+  {
+   "form": "как установ",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "как установило X"
+    }
+   ]
+  },
+  {
+   "form": "может",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "может"
+    }
+   ]
+  },
+  {
+   "form": "возможно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "возможно"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "возможно"
+    }
+   ]
+  },
+  {
+   "form": "вероятно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "вероятно"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "вероятно"
+    }
+   ]
+  },
+  {
+   "form": "видимо",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "видимо"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "видимо"
+    }
+   ]
+  },
+  {
+   "form": "по-видимому",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "по-видимому"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "по-видимому"
+    }
+   ]
+  },
+  {
+   "form": "наверное",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "наверное"
+    }
+   ]
+  },
+  {
+   "form": "кажется",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "кажется"
+    }
+   ]
+  },
+  {
+   "form": "похоже",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "похоже"
+    }
+   ]
+  },
+  {
+   "form": "вряд ли",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "вряд ли"
+    }
+   ]
+  },
+  {
+   "form": "очевидно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "очевидно"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "очевидно"
+    }
+   ]
+  },
+  {
+   "form": "сказа",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "X сказал"
+    }
+   ]
+  },
+  {
+   "form": "сообщ",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "сообщил"
+    }
+   ]
+  },
+  {
+   "form": "заяв",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "заявил"
+    },
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "заявлять"
+    },
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "заявление"
+    }
+   ]
+  },
+  {
+   "form": "счита",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "считает"
+    }
+   ]
+  },
+  {
+   "form": "по словам",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "по словам X"
+    }
+   ]
+  },
+  {
+   "form": "по данным",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "по данным X"
+    }
+   ]
+  },
+  {
+   "form": "как сообща",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "как сообщает X"
+    }
+   ]
+  },
+  {
+   "form": "якобы",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "якобы"
+    }
+   ]
+  },
+  {
+   "form": "мол",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "мол"
+    }
+   ]
+  },
+  {
+   "form": "дескать",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "дескать"
+    }
+   ]
+  },
+  {
+   "form": "будто",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "будто"
+    }
+   ]
+  },
+  {
+   "form": "так называем",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "так называемый"
+    }
+   ]
+  },
+  {
+   "form": "quotes",
+   "match": "punct",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "кавычки дистанцирования"
+    },
+    {
+     "module": "DHA",
+     "code": "QUOTATION_MARKS",
+     "listed": "every pair of quotation marks"
+    }
+   ]
+  },
+  {
+   "form": "ведь",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "ведь"
+    }
+   ]
+  },
+  {
+   "form": "же",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "же"
+    }
+   ]
+  },
+  {
+   "form": "уж",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "уж"
+    }
+   ]
+  },
+  {
+   "form": "именно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "именно"
+    }
+   ]
+  },
+  {
+   "form": "просто",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "просто"
+    }
+   ]
+  },
+  {
+   "form": "несомненно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "несомненно"
+    }
+   ]
+  },
+  {
+   "form": "должно быть",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "должно быть"
+    }
+   ]
+  },
+  {
+   "form": "необходимо",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "необходимо"
+    }
+   ]
+  },
+  {
+   "form": "неизбежно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "неизбежно"
+    }
+   ]
+  },
+  {
+   "form": "\\bсам(ый|ая|ое|ые|ого|ому|ым|ом|ой|ую|ых|ыми)\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "самый"
+    }
+   ]
+  },
+  {
+   "form": "наиболее",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "наиболее"
+    }
+   ]
+  },
+  {
+   "form": "совершенно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "совершенно"
+    }
+   ]
+  },
+  {
+   "form": "вполне",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "вполне"
+    }
+   ]
+  },
+  {
+   "form": "крайне",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "крайне"
+    }
+   ]
+  },
+  {
+   "form": "весьма",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "весьма"
+    }
+   ]
+  },
+  {
+   "form": "чрезвычайно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "чрезвычайно"
+    }
+   ]
+  },
+  {
+   "form": "абсолютно",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "абсолютно"
+    }
+   ]
+  },
+  {
+   "form": "полностью",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "полностью"
+    }
+   ]
+  },
+  {
+   "form": "слишком",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "слишком"
+    }
+   ]
+  },
+  {
+   "form": "\\bпризна(?!к|ни)\\w*",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "признать"
+    }
+   ]
+  },
+  {
+   "form": "признани",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "признание"
+    }
+   ]
+  },
+  {
+   "form": "\\bутвержда\\w*",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "утверждать"
+    }
+   ]
+  },
+  {
+   "form": "утверждени",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "утверждение"
+    }
+   ]
+  },
+  {
+   "form": "уверя",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "уверять"
+    }
+   ]
+  },
+  {
+   "form": "уверени",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "уверение"
+    }
+   ]
+  },
+  {
+   "form": "\\b(жалова(ть|л)\\w*|жалу[юе]т\\w*)",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "жаловаться"
+    }
+   ]
+  },
+  {
+   "form": "жалоб",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "жалоба"
+    }
+   ]
+  },
+  {
+   "form": "\\bобеща(?!ни)\\w*",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "обещать"
+    }
+   ]
+  },
+  {
+   "form": "обещани",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "обещание"
+    }
+   ]
+  },
+  {
+   "form": "скрыва",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "скрывать"
+    }
+   ]
+  },
+  {
+   "form": "\\b(возража(?!ни)\\w*|возраз\\w*)",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "возражать"
+    }
+   ]
+  },
+  {
+   "form": "возражени",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "возражение"
+    }
+   ]
+  },
+  {
+   "form": "проповед",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "проповедовать"
+    }
+   ]
+  },
+  {
+   "form": "восхвал",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "восхвалять"
+    }
+   ]
+  }
+ ]
+}

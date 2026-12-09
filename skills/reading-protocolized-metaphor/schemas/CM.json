@@ -1,0 +1,341 @@
+{
+ "table": "CM",
+ "family": "metaphor",
+ "module_file": "metaphor/index.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "lemma",
+  "target",
+  "cm",
+  "domain",
+  "primary",
+  "form",
+  "mode",
+  "shift",
+  "eval",
+  "voice",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "lemma": {
+   "kind": "open",
+   "what": "lowercase citation form of the vehicle's head"
+  },
+  "target": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "inventory ID or OTHER"
+  },
+  "cm": {
+   "kind": "open",
+   "what": "TARGET IS SOURCE, uppercase"
+  },
+  "domain": {
+   "kind": "closed",
+   "values": [
+    "BODY",
+    "MEDICINE",
+    "PSYCHOLOGY",
+    "PSYCHIATRY",
+    "FAMILY",
+    "BIOLOGY",
+    "ANIMALS",
+    "HUSBANDRY",
+    "ECOLOGY",
+    "AGRICULTURE",
+    "WEATHER",
+    "HYDRAULICS",
+    "GEOLOGY",
+    "CHEMISTRY",
+    "SOCIAL",
+    "LEGAL",
+    "CRIME",
+    "POLITICS",
+    "ECONOMICS",
+    "PEDAGOGY",
+    "MILITARY",
+    "RELIGION",
+    "THEATER",
+    "SPORTS",
+    "ART",
+    "MUSIC",
+    "LINGUISTICS",
+    "LIBRARY",
+    "CARTOGRAPHY",
+    "HUNTING",
+    "ARCHITECTURE",
+    "ENGINEERING",
+    "MANUFACTURING",
+    "ELECTRONICS",
+    "CONTROL",
+    "TRANSPORTATION",
+    "PHOTOGRAPHY",
+    "TEXTILES",
+    "CULINARY",
+    "SPATIAL",
+    "CONTAINER",
+    "PHYS_FORCE",
+    "MATERIAL",
+    "THERMODYNAMICS",
+    "OPTICS",
+    "NAVIGATION",
+    "MATHEMATICS"
+   ],
+   "list": "MD-1",
+   "what": "track A: MD-1 code (§4) or a project domain of the design note; track B: group ID from the frozen groups file (pass it with --domains)"
+  },
+  "primary": {
+   "kind": "closed",
+   "values": [
+    "MORE_IS_UP",
+    "MORE_IS_BIGGER",
+    "IMPORTANT_IS_BIG",
+    "CONTROL_IS_UP",
+    "GOOD_IS_UP",
+    "STATES_ARE_LOCATIONS",
+    "CATEGORIES_ARE_CONTAINERS",
+    "TIME_IS_CONTAINER",
+    "TIME_MOVES",
+    "CHANGE_IS_MOTION",
+    "PURPOSE_IS_DESTINATION",
+    "CAUSES_ARE_SOURCES",
+    "CAUSATION_IS_CONNECTION",
+    "EFFECTS_ARE_TRANSFERS",
+    "COMPULSION_IS_FORCE",
+    "KNOWING_IS_SEEING",
+    "SIMILAR_IS_CLOSE",
+    "DIFFICULT_IS_HEAVY",
+    "ESSENTIAL_IS_INTERNAL"
+   ]
+  },
+  "form": {
+   "kind": "closed",
+   "values": [
+    "LEXICALISED",
+    "NOVEL"
+   ],
+   "what": "two values in a run; ERASED and CONVENTIONAL of package v.3.4 and earlier are both LEXICALISED"
+  },
+  "mode": {
+   "kind": "closed",
+   "values": [
+    "INDIRECT",
+    "DIRECT"
+   ]
+  },
+  "shift": {
+   "kind": "closed",
+   "values": [
+    "PERSONIFICATION",
+    "REIFICATION",
+    "DEPERSONIFICATION"
+   ]
+  },
+  "eval": {
+   "kind": "closed",
+   "values": [
+    "POS",
+    "NEG"
+   ]
+  },
+  "voice": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "AUTHOR or actor ID"
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "target"
+ ],
+ "positional": [
+  "domain",
+  "form",
+  "mode",
+  "shift",
+  "eval"
+ ],
+ "aliases": {
+  "domain": {
+   "body": "BODY",
+   "art": "ART",
+   "m": "MEDICINE",
+   "p": "PSYCHOLOGY",
+   "ps": "PSYCHIATRY",
+   "f": "FAMILY",
+   "b": "BIOLOGY",
+   "a": "ANIMALS",
+   "h": "HUSBANDRY",
+   "e": "ECOLOGY",
+   "ag": "AGRICULTURE",
+   "w": "WEATHER",
+   "hy": "HYDRAULICS",
+   "g": "GEOLOGY",
+   "c": "CHEMISTRY",
+   "s": "SOCIAL",
+   "l": "LEGAL",
+   "cr": "CRIME",
+   "po": "POLITICS",
+   "ec": "ECONOMICS",
+   "pe": "PEDAGOGY",
+   "mi": "MILITARY",
+   "r": "RELIGION",
+   "t": "THEATER",
+   "sp": "SPORTS",
+   "mu": "MUSIC",
+   "li": "LINGUISTICS",
+   "lib": "LIBRARY",
+   "ca": "CARTOGRAPHY",
+   "hu": "HUNTING",
+   "ar": "ARCHITECTURE",
+   "en": "ENGINEERING",
+   "ma": "MANUFACTURING",
+   "el": "ELECTRONICS",
+   "co": "CONTROL",
+   "tr": "TRANSPORTATION",
+   "ph": "PHOTOGRAPHY",
+   "te": "TEXTILES",
+   "cu": "CULINARY",
+   "spa": "SPATIAL",
+   "con": "CONTAINER",
+   "pf": "PHYS_FORCE",
+   "mat": "MATERIAL",
+   "th": "THERMODYNAMICS",
+   "o": "OPTICS",
+   "n": "NAVIGATION",
+   "math": "MATHEMATICS"
+  },
+  "primary": {
+   "miu": "MORE_IS_UP",
+   "mib": "MORE_IS_BIGGER",
+   "iib": "IMPORTANT_IS_BIG",
+   "ciu": "CONTROL_IS_UP",
+   "giu": "GOOD_IS_UP",
+   "sal": "STATES_ARE_LOCATIONS",
+   "cac": "CATEGORIES_ARE_CONTAINERS",
+   "tic": "TIME_IS_CONTAINER",
+   "tm": "TIME_MOVES",
+   "cim": "CHANGE_IS_MOTION",
+   "pid": "PURPOSE_IS_DESTINATION",
+   "cas": "CAUSES_ARE_SOURCES",
+   "cic": "CAUSATION_IS_CONNECTION",
+   "eat": "EFFECTS_ARE_TRANSFERS",
+   "cif": "COMPULSION_IS_FORCE",
+   "kis": "KNOWING_IS_SEEING",
+   "sic": "SIMILAR_IS_CLOSE",
+   "dih": "DIFFICULT_IS_HEAVY",
+   "eii": "ESSENTIAL_IS_INTERNAL"
+  },
+  "form": {
+   "l": "LEXICALISED",
+   "n": "NOVEL"
+  },
+  "mode": {
+   "i": "INDIRECT",
+   "d": "DIRECT"
+  },
+  "shift": {
+   "p": "PERSONIFICATION",
+   "r": "REIFICATION",
+   "d": "DEPERSONIFICATION"
+  },
+  "eval": {
+   "pos": "POS",
+   "neg": "NEG"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "domain"
+   ]
+  },
+  {
+   "columns": [
+    "target",
+    "domain"
+   ]
+  },
+  {
+   "columns": [
+    "shift"
+   ]
+  },
+  {
+   "columns": [
+    "eval"
+   ]
+  },
+  {
+   "columns": [
+    "form"
+   ]
+  },
+  {
+   "columns": [
+    "voice"
+   ]
+  },
+  {
+   "columns": [
+    "primary"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "table": "FOC",
+ "family": "narrative",
+ "module_file": "narrative/FOC.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "psy",
+  "spt",
+  "time",
+  "phr",
+  "ideo",
+  "alter",
+  "emb",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "psy": {
+   "kind": "pattern",
+   "pattern": "INT:[A-Z][A-Z0-9_]*|EXT-OBS:[A-Z][A-Z0-9_]*|EXT-FACT|NONE",
+   "what": "INT:<ID> · EXT-OBS:<ID> · EXT-FACT · NONE"
+  },
+  "spt": {
+   "kind": "pattern",
+   "pattern": "WITH:[A-Z][A-Z0-9_]*|NARR|SURVEY|OVERVIEW",
+   "what": "WITH:<ID> · NARR · SURVEY · OVERVIEW"
+  },
+  "time": {
+   "kind": "closed",
+   "values": [
+    "SYNC",
+    "RETRO"
+   ]
+  },
+  "phr": {
+   "kind": "pattern",
+   "pattern": "N|C:[A-Z][A-Z0-9_]*|MIX:[A-Z][A-Z0-9_]*",
+   "what": "N · C:<ID> · MIX:<ID>"
+  },
+  "ideo": {
+   "kind": "pattern",
+   "pattern": "N|C:[A-Z][A-Z0-9_]*|MIX:[A-Z][A-Z0-9_]*",
+   "what": "N · C:<ID> · MIX:<ID>"
+  },
+  "alter": {
+   "kind": "closed",
+   "values": [
+    "PARALIPSIS",
+    "PARALEPSIS"
+   ]
+  },
+  "emb": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*>[A-Z][A-Z0-9_]*",
+   "what": "<ID1>><ID2>"
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [],
+ "positional": [
+  "psy",
+  "spt",
+  "time",
+  "phr",
+  "ideo"
+ ],
+ "aliases": {
+  "time": {
+   "sync": "SYNC",
+   "r": "RETRO"
+  },
+  "alter": {
+   "p": "PARALIPSIS",
+   "pa": "PARALEPSIS"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "psy"
+   ]
+  },
+  {
+   "columns": [
+    "spt"
+   ]
+  },
+  {
+   "columns": [
+    "time"
+   ]
+  },
+  {
+   "columns": [
+    "phr"
+   ]
+  },
+  {
+   "columns": [
+    "ideo"
+   ]
+  },
+  {
+   "columns": [
+    "alter"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

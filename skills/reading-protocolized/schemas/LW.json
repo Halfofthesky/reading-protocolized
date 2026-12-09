@@ -1,0 +1,213 @@
+{
+ "table": "LW",
+ "family": "narrative",
+ "module_file": "narrative/LW.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "clause",
+  "ctype",
+  "ds",
+  "section",
+  "eval",
+  "device",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "clause": {
+   "kind": "pattern",
+   "pattern": "[a-z]+",
+   "what": "a, b, c…"
+  },
+  "ctype": {
+   "kind": "closed",
+   "values": [
+    "NARRATIVE",
+    "FREE",
+    "COORD",
+    "RESTRICTED"
+   ]
+  },
+  "ds": {
+   "kind": "pattern",
+   "pattern": "\\[[a-z0-9]+[–-][a-z0-9]+\\]",
+   "what": "[x–y]"
+  },
+  "section": {
+   "kind": "closed",
+   "values": [
+    "ABSTRACT",
+    "ORIENTATION",
+    "COMPLICATION",
+    "RESOLUTION",
+    "CODA"
+   ]
+  },
+  "eval": {
+   "kind": "closed",
+   "values": [
+    "EXT",
+    "EMBED",
+    "ACTION",
+    "SUSPENSION"
+   ]
+  },
+  "device": {
+   "kind": "closed",
+   "values": [
+    "INT-GESTURE",
+    "INT-PHON",
+    "INT-QUANT",
+    "INT-REPET",
+    "INT-RITUAL",
+    "CMP-NEG",
+    "CMP-FUT",
+    "CMP-MODAL",
+    "CMP-QUEST",
+    "CMP-IMPER",
+    "CMP-OR",
+    "CMP-COMPAR",
+    "CMP-SUPERL",
+    "COR-PROG",
+    "COR-PART",
+    "COR-APPOS",
+    "COR-ATTRIB",
+    "EXPL"
+   ],
+   "multi": "+"
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "clause"
+ ],
+ "positional": [
+  "ctype",
+  "section",
+  "eval"
+ ],
+ "aliases": {
+  "ctype": {
+   "free": "FREE",
+   "n": "NARRATIVE",
+   "c": "COORD",
+   "r": "RESTRICTED"
+  },
+  "section": {
+   "coda": "CODA",
+   "a": "ABSTRACT",
+   "o": "ORIENTATION",
+   "c": "COMPLICATION",
+   "r": "RESOLUTION"
+  },
+  "eval": {
+   "ext": "EXT",
+   "e": "EMBED",
+   "a": "ACTION",
+   "s": "SUSPENSION"
+  },
+  "device": {
+   "expl": "EXPL",
+   "ig": "INT-GESTURE",
+   "ip": "INT-PHON",
+   "iq": "INT-QUANT",
+   "ir": "INT-REPET",
+   "inr": "INT-RITUAL",
+   "cn": "CMP-NEG",
+   "cf": "CMP-FUT",
+   "cm": "CMP-MODAL",
+   "cq": "CMP-QUEST",
+   "ci": "CMP-IMPER",
+   "co": "CMP-OR",
+   "cc": "CMP-COMPAR",
+   "cs": "CMP-SUPERL",
+   "cp": "COR-PROG",
+   "cop": "COR-PART",
+   "ca": "COR-APPOS",
+   "coa": "COR-ATTRIB"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "section"
+   ]
+  },
+  {
+   "columns": [
+    "ctype"
+   ]
+  },
+  {
+   "columns": [
+    "section",
+    "ctype"
+   ]
+  },
+  {
+   "columns": [
+    "eval"
+   ]
+  },
+  {
+   "columns": [
+    "device"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

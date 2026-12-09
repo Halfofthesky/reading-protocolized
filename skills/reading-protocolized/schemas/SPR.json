@@ -1,0 +1,255 @@
+{
+ "table": "SPR",
+ "family": "narrative",
+ "module_file": "narrative/SPR.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "cat",
+  "who",
+  "emb",
+  "hyp",
+  "inf",
+  "topic",
+  "quote",
+  "ru_form",
+  "profile",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "cat": {
+   "kind": "closed",
+   "values": [
+    "NV",
+    "NRSA",
+    "IS",
+    "FIS",
+    "DS",
+    "FDS",
+    "NW",
+    "NRWA",
+    "IW",
+    "FIW",
+    "DW",
+    "FDW",
+    "NI",
+    "NRTA",
+    "IT",
+    "FIT",
+    "DT",
+    "FDT",
+    "NRS",
+    "NRW",
+    "NRT",
+    "N"
+   ]
+  },
+  "who": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "character inventory ID; NARR for the narrator's own discourse in N rows"
+  },
+  "emb": {
+   "kind": "closed",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "hyp": {
+   "kind": "closed",
+   "values": [
+    "h"
+   ]
+  },
+  "inf": {
+   "kind": "closed",
+   "values": [
+    "i"
+   ]
+  },
+  "topic": {
+   "kind": "closed",
+   "values": [
+    "p"
+   ]
+  },
+  "quote": {
+   "kind": "closed",
+   "values": [
+    "q"
+   ]
+  },
+  "ru_form": {
+   "kind": "closed",
+   "values": [
+    "ПР",
+    "КР-нарр",
+    "КР-перс",
+    "СКР",
+    "НПР-А",
+    "НПР-Б",
+    "НП-восприятие",
+    "НП-монолог",
+    "прямая_номинация",
+    "НАП"
+   ]
+  },
+  "profile": {
+   "kind": "pattern",
+   "pattern": "[NC0]{8}",
+   "what": "8 characters from N C 0"
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "who"
+ ],
+ "positional": [
+  "cat",
+  "emb"
+ ],
+ "aliases": {
+  "cat": {
+   "nv": "NV",
+   "nrsa": "NRSA",
+   "is": "IS",
+   "fis": "FIS",
+   "ds": "DS",
+   "fds": "FDS",
+   "nw": "NW",
+   "nrwa": "NRWA",
+   "iw": "IW",
+   "fiw": "FIW",
+   "dw": "DW",
+   "fdw": "FDW",
+   "ni": "NI",
+   "nrta": "NRTA",
+   "it": "IT",
+   "fit": "FIT",
+   "dt": "DT",
+   "fdt": "FDT",
+   "nrs": "NRS",
+   "nrw": "NRW",
+   "nrt": "NRT",
+   "n": "N"
+  },
+  "emb": {
+   "0": "0",
+   "1": "1",
+   "2": "2",
+   "3": "3"
+  },
+  "hyp": {
+   "h": "h"
+  },
+  "inf": {
+   "i": "i"
+  },
+  "topic": {
+   "p": "p"
+  },
+  "quote": {
+   "q": "q"
+  },
+  "ru_form": {
+   "пр": "ПР",
+   "скр": "СКР",
+   "нап": "НАП",
+   "кн": "КР-нарр",
+   "кп": "КР-перс",
+   "на": "НПР-А",
+   "нб": "НПР-Б",
+   "нв": "НП-восприятие",
+   "нм": "НП-монолог",
+   "пн": "прямая_номинация"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "cat"
+   ],
+   "words": true,
+   "merge": {
+    "DS+FDS": [
+     "DS",
+     "FDS"
+    ]
+   }
+  },
+  {
+   "columns": [
+    "cat"
+   ]
+  },
+  {
+   "columns": [
+    "who",
+    "cat"
+   ]
+  },
+  {
+   "columns": [
+    "ru_form"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

@@ -38,7 +38,7 @@
 |---|---|
 | Claude (сайт и приложения) | Customize → Skills → «+» → Create skill → Upload a skill; в обновлённом интерфейсе — Plugins → Add → Upload plugin |
 | Claude Code | распакуйте архив в папку `~/.claude/skills/` (в Windows — `C:\Users\<имя>\.claude\skills\`): внутри появится папка с именем скилла (например, `reading-protocolized`) с файлом `SKILL.md` и остальными файлами |
-| Codex (OpenAI) | распакуйте архив в папку `~/.agents/skills/` (в Windows — `C:\Users\<имя>\.agents\skills\`): внутри появится папка с именем скилла (например, `reading-protocolized`) с файлом `SKILL.md` и остальными файлами. Codex найдёт скилл сам; если этого не произошло, перезапустите Codex |
+| Codex (OpenAI) | распакуйте архив в папку `~/.agents/skills/` (в Windows — `C:\Users\<имя>\.agents\skills\`): внутри появится папка с именем скилла (например, `reading-protocolized`) с файлом `SKILL.md` и остальными файлами. Codex найдёт скилл сам; если этого не произошло, перезапустите Codex. Или напишите в Codex `$skill-installer` и попросите установить скилл из `https://github.com/Halfofthesky/reading-protocolized/tree/main/skills/reading-protocolized` (для другого варианта замените конец адреса его именем) |
 | Gemini (сайт и приложения) | Customize (если пункта не видно — сначала More) → Skills → Create → Upload → выберите `.zip` → проверьте описание и инструкции → Create |
 
 Если окно загрузки не принимает `.skill`, загрузите тот же скилл в виде `.zip`.

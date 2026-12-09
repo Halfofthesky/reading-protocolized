@@ -1,0 +1,130 @@
+{
+ "table": "AP-ENG",
+ "family": "cda",
+ "module_file": "cda/AP.md",
+ "header_in_file": 2,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "eng",
+  "source",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "eng": {
+   "kind": "closed",
+   "values": [
+    "MONOGLOSS",
+    "DENY",
+    "COUNTER",
+    "CONCUR",
+    "PRONOUNCE",
+    "ENDORSE",
+    "ENTERTAIN",
+    "ACKNOWLEDGE",
+    "DISTANCE"
+   ]
+  },
+  "source": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "AUTHOR or actor ID"
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "candidates": {
+  "disposition": "eng",
+  "not_value": "NOT_MARKER",
+  "columns": [
+   "marker",
+   "cand"
+  ],
+  "script": "eng_candidates.py"
+ },
+ "id_columns": [
+  "source"
+ ],
+ "positional": [
+  "eng"
+ ],
+ "aliases": {
+  "eng": {
+   "deny": "DENY",
+   "m": "MONOGLOSS",
+   "c": "COUNTER",
+   "co": "CONCUR",
+   "p": "PRONOUNCE",
+   "e": "ENDORSE",
+   "en": "ENTERTAIN",
+   "a": "ACKNOWLEDGE",
+   "d": "DISTANCE"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "eng"
+   ]
+  },
+  {
+   "columns": [
+    "source",
+    "eng"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

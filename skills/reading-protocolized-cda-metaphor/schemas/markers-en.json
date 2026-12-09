@@ -1,0 +1,980 @@
+{
+ "language": "en",
+ "what": "Marker lexicon of the candidate scripts (eng_candidates.py for AP-ENG, dha_candidates.py for DHA). Each entry is a form written once, with every use: the module, the code the module's list gives it, and the item as the list in the module file writes it (`listed`; cda/AP.md, table of Engagement markers; cda/DHA.md, DHA.3 word lists). match: word = one word; phrase = consecutive words; stem = consecutive words, the last one only begun (every form); regex = a pattern on the lowercased sentence (ё as е); punct: '?' = every question mark, 'quotes' = every pair of quotation marks. A new language is a new file of this kind.",
+ "entries": [
+  {
+   "form": "\\bnot\\b|\\b\\w+n['’]t\\b|\\bcannot\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "not"
+    }
+   ]
+  },
+  {
+   "form": "never",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "never"
+    }
+   ]
+  },
+  {
+   "form": "no",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "no"
+    }
+   ]
+  },
+  {
+   "form": "nothing",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "nothing"
+    }
+   ]
+  },
+  {
+   "form": "\\bfail(s|ed|ing)? to\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "fail to"
+    }
+   ]
+  },
+  {
+   "form": "neither",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "neither"
+    }
+   ]
+  },
+  {
+   "form": "nor",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "nor"
+    }
+   ]
+  },
+  {
+   "form": "none",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "none"
+    }
+   ]
+  },
+  {
+   "form": "nobody",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "nobody"
+    }
+   ]
+  },
+  {
+   "form": "nowhere",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DENY",
+     "listed": "nowhere"
+    }
+   ]
+  },
+  {
+   "form": "but",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "but"
+    }
+   ]
+  },
+  {
+   "form": "however",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "however"
+    }
+   ]
+  },
+  {
+   "form": "yet",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "yet"
+    }
+   ]
+  },
+  {
+   "form": "although",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "although"
+    }
+   ]
+  },
+  {
+   "form": "even",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "even"
+    },
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "even"
+    }
+   ]
+  },
+  {
+   "form": "surprisingly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "surprisingly"
+    }
+   ]
+  },
+  {
+   "form": "only",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "only"
+    },
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "only"
+    }
+   ]
+  },
+  {
+   "form": "actually",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "COUNTER",
+     "listed": "actually"
+    }
+   ]
+  },
+  {
+   "form": "of course",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "of course"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "of course"
+    }
+   ]
+  },
+  {
+   "form": "naturally",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "naturally"
+    }
+   ]
+  },
+  {
+   "form": "obviously",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "obviously"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "obviously"
+    }
+   ]
+  },
+  {
+   "form": "admittedly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "admittedly"
+    }
+   ]
+  },
+  {
+   "form": "not surprisingly",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "not surprisingly"
+    }
+   ]
+  },
+  {
+   "form": "?",
+   "match": "punct",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "CONCUR",
+     "listed": "leading questions"
+    },
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "expository questions"
+    }
+   ]
+  },
+  {
+   "form": "i contend",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "I contend"
+    }
+   ]
+  },
+  {
+   "form": "the fact is",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "the fact is"
+    }
+   ]
+  },
+  {
+   "form": "indeed",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "indeed"
+    }
+   ]
+  },
+  {
+   "form": "it is absolutely clear",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "it is absolutely clear"
+    }
+   ]
+  },
+  {
+   "form": "\\bwe must recogni[sz]e\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "PRONOUNCE",
+     "listed": "we must recognise"
+    }
+   ]
+  },
+  {
+   "form": "\\bshow(s|ed|n|ing)?\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "X shows"
+    }
+   ]
+  },
+  {
+   "form": "demonstrat",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "demonstrates"
+    }
+   ]
+  },
+  {
+   "form": "\\bprov(e|es|ed|en|ing)\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "proves"
+    }
+   ]
+  },
+  {
+   "form": "\\b(finds?|finding|found)\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "finds"
+    }
+   ]
+  },
+  {
+   "form": "\\bas\\b[^.;:?!]{1,60}?\\bha(s|ve) shown\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENDORSE",
+     "listed": "as X has shown"
+    }
+   ]
+  },
+  {
+   "form": "may",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "may"
+    }
+   ]
+  },
+  {
+   "form": "might",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "might"
+    }
+   ]
+  },
+  {
+   "form": "perhaps",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "perhaps"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "perhaps"
+    }
+   ]
+  },
+  {
+   "form": "probably",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "probably"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "probably"
+    }
+   ]
+  },
+  {
+   "form": "it seems",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "it seems"
+    }
+   ]
+  },
+  {
+   "form": "apparently",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "apparently"
+    },
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "apparently"
+    }
+   ]
+  },
+  {
+   "form": "i think",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "I think"
+    }
+   ]
+  },
+  {
+   "form": "i suspect",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ENTERTAIN",
+     "listed": "I suspect"
+    }
+   ]
+  },
+  {
+   "form": "said",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "X said"
+    }
+   ]
+  },
+  {
+   "form": "believ",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "believes"
+    }
+   ]
+  },
+  {
+   "form": "report",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "reports"
+    }
+   ]
+  },
+  {
+   "form": "argu",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "argues"
+    }
+   ]
+  },
+  {
+   "form": "according to",
+   "match": "phrase",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "ACKNOWLEDGE",
+     "listed": "according to X"
+    }
+   ]
+  },
+  {
+   "form": "claim",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "X claims"
+    },
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "claim"
+    }
+   ]
+  },
+  {
+   "form": "\\bit is rumou?red\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "it is rumoured"
+    }
+   ]
+  },
+  {
+   "form": "quotes",
+   "match": "punct",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "scare quotes"
+    },
+    {
+     "module": "DHA",
+     "code": "QUOTATION_MARKS",
+     "listed": "every pair of quotation marks"
+    }
+   ]
+  },
+  {
+   "form": "so-called",
+   "match": "word",
+   "uses": [
+    {
+     "module": "AP-ENG",
+     "code": "DISTANCE",
+     "listed": "so-called"
+    }
+   ]
+  },
+  {
+   "form": "just",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "just"
+    }
+   ]
+  },
+  {
+   "form": "simply",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "simply"
+    }
+   ]
+  },
+  {
+   "form": "merely",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "PARTICLE",
+     "listed": "merely"
+    }
+   ]
+  },
+  {
+   "form": "certainly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "certainly"
+    }
+   ]
+  },
+  {
+   "form": "clearly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "clearly"
+    }
+   ]
+  },
+  {
+   "form": "surely",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "surely"
+    }
+   ]
+  },
+  {
+   "form": "possibly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "possibly"
+    }
+   ]
+  },
+  {
+   "form": "necessarily",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "necessarily"
+    }
+   ]
+  },
+  {
+   "form": "inevitably",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "MODAL",
+     "listed": "inevitably"
+    }
+   ]
+  },
+  {
+   "form": "most",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "most"
+    }
+   ]
+  },
+  {
+   "form": "utterly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "utterly"
+    }
+   ]
+  },
+  {
+   "form": "completely",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "completely"
+    }
+   ]
+  },
+  {
+   "form": "entirely",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "entirely"
+    }
+   ]
+  },
+  {
+   "form": "absolutely",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "absolutely"
+    }
+   ]
+  },
+  {
+   "form": "extremely",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "extremely"
+    }
+   ]
+  },
+  {
+   "form": "highly",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "highly"
+    }
+   ]
+  },
+  {
+   "form": "totally",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "totally"
+    }
+   ]
+  },
+  {
+   "form": "quite",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "quite"
+    }
+   ]
+  },
+  {
+   "form": "too",
+   "match": "word",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "DEGREE",
+     "listed": "too"
+    }
+   ]
+  },
+  {
+   "form": "\\badmit(s|ted|ting)?\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "admit"
+    }
+   ]
+  },
+  {
+   "form": "admission",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "admission"
+    }
+   ]
+  },
+  {
+   "form": "insist",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "insist"
+    }
+   ]
+  },
+  {
+   "form": "\\bassur(e|es|ed|ing)\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "assure"
+    }
+   ]
+  },
+  {
+   "form": "assurance",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "assurance"
+    }
+   ]
+  },
+  {
+   "form": "\\bcomplain(s|ed|ing)?\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "complain"
+    }
+   ]
+  },
+  {
+   "form": "complaint",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "complaint"
+    }
+   ]
+  },
+  {
+   "form": "conced",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "concede"
+    }
+   ]
+  },
+  {
+   "form": "confess",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "confess"
+    }
+   ]
+  },
+  {
+   "form": "boast",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "boast"
+    }
+   ]
+  },
+  {
+   "form": "promis",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "promise"
+    }
+   ]
+  },
+  {
+   "form": "alleg",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "allege"
+    }
+   ]
+  },
+  {
+   "form": "\\bconsol(e|es|ed|ing)\\b",
+   "match": "regex",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "console"
+    }
+   ]
+  },
+  {
+   "form": "consolation",
+   "match": "stem",
+   "uses": [
+    {
+     "module": "DHA",
+     "code": "VERB_OF_SAYING_FEELING",
+     "listed": "consolation"
+    }
+   ]
+  }
+ ]
+}

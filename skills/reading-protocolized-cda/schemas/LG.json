@@ -1,0 +1,240 @@
+{
+ "table": "LG",
+ "family": "cda",
+ "module_file": "cda/LG.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "practice",
+  "direction",
+  "category",
+  "subtype",
+  "voice",
+  "deployed",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "practice": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "practice inventory ID"
+  },
+  "direction": {
+   "kind": "closed",
+   "values": [
+    "LEGITIMATE",
+    "DELEGITIMATE"
+   ]
+  },
+  "category": {
+   "kind": "closed",
+   "values": [
+    "AUTHORISATION",
+    "MORAL_EVALUATION",
+    "RATIONALISATION",
+    "MYTHOPOESIS",
+    "EXTENSION"
+   ]
+  },
+  "subtype": {
+   "kind": "closed",
+   "values": [
+    "PERSONAL",
+    "EXPERT",
+    "ROLE_MODEL",
+    "IMPERSONAL",
+    "TRADITION",
+    "CONFORMITY",
+    "EVALUATION",
+    "ABSTRACTION",
+    "ANALOGY",
+    "INSTR_GOAL",
+    "INSTR_MEANS",
+    "INSTR_EFFECT",
+    "THEOR_DEFINITION",
+    "THEOR_EXPLANATION",
+    "THEOR_PREDICTION",
+    "MORAL_TALE",
+    "CAUTIONARY_TALE",
+    "EMOTION",
+    "HYPOTHETICAL_FUTURE",
+    "ALTRUISM"
+   ],
+   "depends_on": "category",
+   "by": {
+    "AUTHORISATION": [
+     "PERSONAL",
+     "EXPERT",
+     "ROLE_MODEL",
+     "IMPERSONAL",
+     "TRADITION",
+     "CONFORMITY"
+    ],
+    "MORAL_EVALUATION": [
+     "EVALUATION",
+     "ABSTRACTION",
+     "ANALOGY"
+    ],
+    "RATIONALISATION": [
+     "INSTR_GOAL",
+     "INSTR_MEANS",
+     "INSTR_EFFECT",
+     "THEOR_DEFINITION",
+     "THEOR_EXPLANATION",
+     "THEOR_PREDICTION"
+    ],
+    "MYTHOPOESIS": [
+     "MORAL_TALE",
+     "CAUTIONARY_TALE"
+    ],
+    "EXTENSION": [
+     "EMOTION",
+     "HYPOTHETICAL_FUTURE",
+     "ALTRUISM"
+    ]
+   },
+   "otherwise": "empty"
+  },
+  "voice": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "AUTHOR or the actor ID of the quoted or reported source"
+  },
+  "deployed": {
+   "kind": "closed",
+   "values": [
+    "LEGITIMATE",
+    "DELEGITIMATE"
+   ]
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "practice",
+  "voice"
+ ],
+ "positional": [
+  "direction",
+  "category",
+  "subtype"
+ ],
+ "aliases": {
+  "direction": {
+   "l": "LEGITIMATE",
+   "d": "DELEGITIMATE"
+  },
+  "category": {
+   "a": "AUTHORISATION",
+   "me": "MORAL_EVALUATION",
+   "r": "RATIONALISATION",
+   "m": "MYTHOPOESIS",
+   "e": "EXTENSION"
+  },
+  "subtype": {
+   "p": "PERSONAL",
+   "e": "EXPERT",
+   "rm": "ROLE_MODEL",
+   "i": "IMPERSONAL",
+   "t": "TRADITION",
+   "c": "CONFORMITY",
+   "ev": "EVALUATION",
+   "a": "ABSTRACTION",
+   "an": "ANALOGY",
+   "ig": "INSTR_GOAL",
+   "im": "INSTR_MEANS",
+   "ie": "INSTR_EFFECT",
+   "td": "THEOR_DEFINITION",
+   "te": "THEOR_EXPLANATION",
+   "tp": "THEOR_PREDICTION",
+   "mt": "MORAL_TALE",
+   "ct": "CAUTIONARY_TALE",
+   "em": "EMOTION",
+   "hf": "HYPOTHETICAL_FUTURE",
+   "al": "ALTRUISM"
+  },
+  "deployed": {
+   "l": "LEGITIMATE",
+   "d": "DELEGITIMATE"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "practice",
+    "direction"
+   ]
+  },
+  {
+   "columns": [
+    "category",
+    "subtype"
+   ]
+  },
+  {
+   "columns": [
+    "direction",
+    "category"
+   ]
+  },
+  {
+   "columns": [
+    "voice"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

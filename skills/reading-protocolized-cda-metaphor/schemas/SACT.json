@@ -1,0 +1,176 @@
+{
+ "table": "SACT",
+ "family": "cda",
+ "module_file": "cda/SACT.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "practice",
+  "type",
+  "agency",
+  "activation",
+  "abstraction",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "practice": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "practice inventory ID"
+  },
+  "type": {
+   "kind": "closed",
+   "values": [
+    "MATERIAL",
+    "SEMIOTIC",
+    "REACTION"
+   ]
+  },
+  "agency": {
+   "kind": "closed",
+   "values": [
+    "AGENTIALISED",
+    "EVENTUATED",
+    "EXISTENTIALISED",
+    "NATURALISED"
+   ]
+  },
+  "activation": {
+   "kind": "closed",
+   "values": [
+    "ACTIVATED",
+    "OBJECTIVATED",
+    "DESCRIPTIVISED"
+   ]
+  },
+  "abstraction": {
+   "kind": "closed",
+   "values": [
+    "SPECIFIC",
+    "GENERALISED",
+    "ABSTRACTED"
+   ]
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "practice"
+ ],
+ "positional": [
+  "type",
+  "agency",
+  "activation",
+  "abstraction"
+ ],
+ "aliases": {
+  "type": {
+   "m": "MATERIAL",
+   "s": "SEMIOTIC",
+   "r": "REACTION"
+  },
+  "agency": {
+   "a": "AGENTIALISED",
+   "e": "EVENTUATED",
+   "ex": "EXISTENTIALISED",
+   "n": "NATURALISED"
+  },
+  "activation": {
+   "a": "ACTIVATED",
+   "o": "OBJECTIVATED",
+   "d": "DESCRIPTIVISED"
+  },
+  "abstraction": {
+   "s": "SPECIFIC",
+   "g": "GENERALISED",
+   "a": "ABSTRACTED"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "practice",
+    "agency"
+   ],
+   "merge": {
+    "NO_HUMAN_DOER": [
+     "EVENTUATED",
+     "EXISTENTIALISED",
+     "NATURALISED"
+    ]
+   }
+  },
+  {
+   "columns": [
+    "practice",
+    "agency"
+   ]
+  },
+  {
+   "columns": [
+    "practice",
+    "activation"
+   ]
+  },
+  {
+   "columns": [
+    "practice",
+    "abstraction"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

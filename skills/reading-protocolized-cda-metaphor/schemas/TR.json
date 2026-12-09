@@ -1,0 +1,249 @@
+{
+ "table": "TR",
+ "family": "cda",
+ "module_file": "cda/TR.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "process",
+  "subtype",
+  "p1_role",
+  "p1",
+  "p2_role",
+  "p2",
+  "clause_voice",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "process": {
+   "kind": "closed",
+   "values": [
+    "MATERIAL",
+    "MENTAL",
+    "VERBAL",
+    "BEHAVIOURAL",
+    "RELATIONAL",
+    "EXISTENTIAL"
+   ]
+  },
+  "subtype": {
+   "kind": "closed",
+   "values": [
+    "PERCEPTION",
+    "COGNITION",
+    "DESIDERATION",
+    "EMOTION",
+    "ATTRIBUTIVE",
+    "IDENTIFYING"
+   ],
+   "depends_on": "process",
+   "by": {
+    "MENTAL": [
+     "PERCEPTION",
+     "COGNITION",
+     "DESIDERATION",
+     "EMOTION"
+    ],
+    "RELATIONAL": [
+     "ATTRIBUTIVE",
+     "IDENTIFYING"
+    ]
+   },
+   "otherwise": "empty"
+  },
+  "p1_role": {
+   "kind": "closed",
+   "values": [
+    "ACTOR",
+    "SENSER",
+    "SAYER",
+    "BEHAVER",
+    "CARRIER",
+    "TOKEN",
+    "EXISTENT",
+    "NONE"
+   ]
+  },
+  "p1": {
+   "kind": "open",
+   "what": "actor inventory ID, a short label, or ∅"
+  },
+  "p2_role": {
+   "kind": "closed",
+   "values": [
+    "GOAL",
+    "SCOPE",
+    "RECIPIENT",
+    "CLIENT",
+    "PHENOMENON",
+    "RECEIVER",
+    "TARGET",
+    "VERBIAGE",
+    "ATTRIBUTE",
+    "VALUE",
+    "NONE"
+   ]
+  },
+  "p2": {
+   "kind": "open",
+   "what": "ID, label or ∅"
+  },
+  "clause_voice": {
+   "kind": "closed",
+   "values": [
+    "OPERATIVE",
+    "RECEPTIVE_AGENT",
+    "RECEPTIVE_NO_AGENT",
+    "MIDDLE",
+    "NOMINALISED",
+    "NONFINITE",
+    "INDEF_PERSONAL",
+    "IMPERSONAL"
+   ]
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "p1",
+  "p2"
+ ],
+ "positional": [
+  "process",
+  "subtype",
+  "p1_role",
+  "p2_role",
+  "clause_voice"
+ ],
+ "aliases": {
+  "process": {
+   "m": "MATERIAL",
+   "me": "MENTAL",
+   "v": "VERBAL",
+   "b": "BEHAVIOURAL",
+   "r": "RELATIONAL",
+   "e": "EXISTENTIAL"
+  },
+  "subtype": {
+   "p": "PERCEPTION",
+   "c": "COGNITION",
+   "d": "DESIDERATION",
+   "e": "EMOTION",
+   "a": "ATTRIBUTIVE",
+   "i": "IDENTIFYING"
+  },
+  "p1_role": {
+   "none": "NONE",
+   "a": "ACTOR",
+   "s": "SENSER",
+   "sa": "SAYER",
+   "b": "BEHAVER",
+   "c": "CARRIER",
+   "t": "TOKEN",
+   "e": "EXISTENT"
+  },
+  "p2_role": {
+   "goal": "GOAL",
+   "none": "NONE",
+   "s": "SCOPE",
+   "r": "RECIPIENT",
+   "c": "CLIENT",
+   "p": "PHENOMENON",
+   "re": "RECEIVER",
+   "t": "TARGET",
+   "v": "VERBIAGE",
+   "a": "ATTRIBUTE",
+   "va": "VALUE"
+  },
+  "clause_voice": {
+   "o": "OPERATIVE",
+   "ra": "RECEPTIVE_AGENT",
+   "rna": "RECEPTIVE_NO_AGENT",
+   "m": "MIDDLE",
+   "n": "NOMINALISED",
+   "no": "NONFINITE",
+   "ip": "INDEF_PERSONAL",
+   "i": "IMPERSONAL"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "p1",
+    "process"
+   ]
+  },
+  {
+   "columns": [
+    "p2",
+    "process"
+   ]
+  },
+  {
+   "columns": [
+    "process",
+    "clause_voice"
+   ]
+  },
+  {
+   "columns": [
+    "p1_role",
+    "p1"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

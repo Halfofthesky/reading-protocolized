@@ -1,0 +1,222 @@
+{
+ "table": "GEN",
+ "family": "narrative",
+ "module_file": "narrative/GEN.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "events",
+  "level",
+  "anachrony",
+  "scope",
+  "line",
+  "func",
+  "reach",
+  "extent",
+  "move",
+  "freq",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "events": {
+   "kind": "pattern",
+   "pattern": "E[0-9]+(,E[0-9]+)*",
+   "what": "E-numbers from the chronology, comma-separated"
+  },
+  "level": {
+   "kind": "closed",
+   "values": [
+    "FIRST",
+    "META",
+    "META2"
+   ]
+  },
+  "anachrony": {
+   "kind": "closed",
+   "values": [
+    "NONE",
+    "ANALEPSIS",
+    "PROLEPSIS"
+   ]
+  },
+  "scope": {
+   "kind": "closed",
+   "values": [
+    "EXT",
+    "INT",
+    "MIXED"
+   ]
+  },
+  "line": {
+   "kind": "closed",
+   "values": [
+    "HOMO",
+    "HETERO"
+   ]
+  },
+  "func": {
+   "kind": "closed",
+   "values": [
+    "COMPLETING",
+    "REPEATING"
+   ]
+  },
+  "reach": {
+   "kind": "open",
+   "what": "story-time expression or ?"
+  },
+  "extent": {
+   "kind": "open",
+   "what": "story-time expression or ?"
+  },
+  "move": {
+   "kind": "closed",
+   "values": [
+    "SCENE",
+    "SUMMARY",
+    "ELLIPSIS",
+    "PAUSE",
+    "EXCURSUS"
+   ]
+  },
+  "freq": {
+   "kind": "closed",
+   "values": [
+    "SING",
+    "REP",
+    "ITER",
+    "PSEUDO-ITER"
+   ]
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "events"
+ ],
+ "positional": [
+  "level",
+  "anachrony",
+  "move",
+  "freq"
+ ],
+ "aliases": {
+  "level": {
+   "meta": "META",
+   "f": "FIRST",
+   "m": "META2"
+  },
+  "anachrony": {
+   "none": "NONE",
+   "a": "ANALEPSIS",
+   "p": "PROLEPSIS"
+  },
+  "scope": {
+   "ext": "EXT",
+   "int": "INT",
+   "m": "MIXED"
+  },
+  "line": {
+   "homo": "HOMO",
+   "h": "HETERO"
+  },
+  "func": {
+   "c": "COMPLETING",
+   "r": "REPEATING"
+  },
+  "move": {
+   "s": "SCENE",
+   "su": "SUMMARY",
+   "e": "ELLIPSIS",
+   "p": "PAUSE",
+   "ex": "EXCURSUS"
+  },
+  "freq": {
+   "sing": "SING",
+   "rep": "REP",
+   "iter": "ITER",
+   "pi": "PSEUDO-ITER"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "anachrony",
+    "scope",
+    "func"
+   ]
+  },
+  {
+   "columns": [
+    "move"
+   ],
+   "words": true
+  },
+  {
+   "columns": [
+    "level",
+    "move"
+   ],
+   "words": true
+  },
+  {
+   "columns": [
+    "freq"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}

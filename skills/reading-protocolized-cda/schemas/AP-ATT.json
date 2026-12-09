@@ -1,0 +1,223 @@
+{
+ "table": "AP-ATT",
+ "family": "cda",
+ "module_file": "cda/AP.md",
+ "header_in_file": 1,
+ "columns": [
+  "row",
+  "loc",
+  "span",
+  "type",
+  "subtype",
+  "polarity",
+  "realisation",
+  "target",
+  "source",
+  "grad",
+  "irony",
+  "uncertain",
+  "alt",
+  "notes"
+ ],
+ "codes": {
+  "row": {
+   "kind": "pattern",
+   "pattern": "[0-9]+",
+   "what": "sequential integer from 1"
+  },
+  "loc": {
+   "kind": "pattern",
+   "pattern": "¶[0-9]+\\.s[0-9]+(-(¶[0-9]+\\.s)?[0-9]+)?|p\\.[0-9]+(-(p\\.)?[0-9]+)?",
+   "what": "core §2: ¶N.sM, ¶N.sM-K, ¶N.sM-¶P.sQ, p.N, p.N-M"
+  },
+  "span": {
+   "kind": "pattern",
+   "pattern": "\"[^\"]*\"",
+   "what": "exact quoted text in straight double quotes"
+  },
+  "type": {
+   "kind": "closed",
+   "values": [
+    "AFFECT",
+    "JUDGEMENT",
+    "APPRECIATION"
+   ]
+  },
+  "subtype": {
+   "kind": "closed",
+   "values": [
+    "HAPPINESS",
+    "SECURITY",
+    "SATISFACTION",
+    "INCLINATION",
+    "NORMALITY",
+    "CAPACITY",
+    "TENACITY",
+    "VERACITY",
+    "PROPRIETY",
+    "REACTION",
+    "COMPOSITION",
+    "VALUATION"
+   ],
+   "depends_on": "type",
+   "by": {
+    "AFFECT": [
+     "HAPPINESS",
+     "SECURITY",
+     "SATISFACTION",
+     "INCLINATION"
+    ],
+    "JUDGEMENT": [
+     "NORMALITY",
+     "CAPACITY",
+     "TENACITY",
+     "VERACITY",
+     "PROPRIETY"
+    ],
+    "APPRECIATION": [
+     "REACTION",
+     "COMPOSITION",
+     "VALUATION"
+    ]
+   },
+   "otherwise": "empty"
+  },
+  "polarity": {
+   "kind": "closed",
+   "values": [
+    "POS",
+    "NEG"
+   ]
+  },
+  "realisation": {
+   "kind": "closed",
+   "values": [
+    "INSCRIBED",
+    "PROVOKED",
+    "FLAGGED",
+    "AFFORDED"
+   ]
+  },
+  "target": {
+   "kind": "open",
+   "what": "actor or practice ID, or short label of the thing evaluated"
+  },
+  "source": {
+   "kind": "pattern",
+   "pattern": "[A-Z][A-Z0-9_]*",
+   "what": "AUTHOR or actor ID"
+  },
+  "grad": {
+   "kind": "closed",
+   "values": [
+    "FORCE_UP",
+    "FORCE_DOWN",
+    "FOCUS_SHARPEN",
+    "FOCUS_SOFTEN"
+   ]
+  },
+  "irony": {
+   "kind": "closed",
+   "values": [
+    "yes"
+   ]
+  },
+  "uncertain": {
+   "kind": "closed",
+   "values": [
+    "code",
+    "inclusion",
+    "boundary"
+   ]
+  },
+  "alt": {
+   "kind": "pattern",
+   "pattern": "[a-z][a-z0-9_]*=\\S.*",
+   "what": "runner-up code written column=CODE"
+  },
+  "notes": {
+   "kind": "open",
+   "what": "free text"
+  }
+ },
+ "id_columns": [
+  "target",
+  "source"
+ ],
+ "positional": [
+  "type",
+  "subtype",
+  "polarity",
+  "realisation"
+ ],
+ "aliases": {
+  "type": {
+   "a": "AFFECT",
+   "j": "JUDGEMENT",
+   "ap": "APPRECIATION"
+  },
+  "subtype": {
+   "h": "HAPPINESS",
+   "s": "SECURITY",
+   "sa": "SATISFACTION",
+   "i": "INCLINATION",
+   "n": "NORMALITY",
+   "c": "CAPACITY",
+   "t": "TENACITY",
+   "v": "VERACITY",
+   "p": "PROPRIETY",
+   "r": "REACTION",
+   "co": "COMPOSITION",
+   "va": "VALUATION"
+  },
+  "polarity": {
+   "pos": "POS",
+   "neg": "NEG"
+  },
+  "realisation": {
+   "i": "INSCRIBED",
+   "p": "PROVOKED",
+   "f": "FLAGGED",
+   "a": "AFFORDED"
+  },
+  "grad": {
+   "fu": "FORCE_UP",
+   "fd": "FORCE_DOWN",
+   "fs": "FOCUS_SHARPEN",
+   "fos": "FOCUS_SOFTEN"
+  },
+  "irony": {
+   "yes": "yes"
+  },
+  "uncertain": {
+   "code": "code",
+   "i": "inclusion",
+   "b": "boundary"
+  }
+ },
+ "summary_counts": [
+  {
+   "columns": [
+    "target",
+    "type",
+    "subtype",
+    "polarity"
+   ]
+  },
+  {
+   "columns": [
+    "realisation"
+   ]
+  },
+  {
+   "columns": [
+    "source"
+   ]
+  },
+  {
+   "columns": [
+    "irony"
+   ]
+  }
+ ]
+}
