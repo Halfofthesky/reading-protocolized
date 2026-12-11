@@ -4,7 +4,7 @@
 
 **Скиллы для проверяемого анализа дискурса, нарратива и концептуальных метафор с помощью LLM.**
 
-Версия 1.0, 9 декабря 2026 г.
+Версия 1.0.1, 11 декабря 2026 г.
 
 ## Что это
 
@@ -123,7 +123,7 @@
 
 «Устройство для чтения» (*Reading, protocolized*) © 2026 Yury Sorochkin. Пакет распространяется по лицензии CC BY-NC 4.0 (Creative Commons Attribution-NonCommercial 4.0 International; полный текст — в файле `LICENSE`): его можно использовать, распространять и переделывать в некоммерческих целях с указанием автора. Отчёты и таблицы, которые вы с его помощью получили, принадлежат вам. По поводу коммерческого использования пишите на halfofthesky@gmail.com.
 
-Как цитировать: Sorochkin, Y. (2026). *Reading, protocolized: Skills for traceable, LLM-assisted CDA, conceptual metaphor and narrative analysis* (Version 1.0). https://github.com/Halfofthesky/reading-protocolized
+Как цитировать: Sorochkin, Y. (2026). *Reading, protocolized: Skills for traceable, LLM-assisted CDA, conceptual metaphor and narrative analysis* (Version 1.0.1). https://github.com/Halfofthesky/reading-protocolized
 
 ---
 

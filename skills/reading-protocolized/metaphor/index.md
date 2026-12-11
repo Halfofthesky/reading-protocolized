@@ -159,7 +159,7 @@ Passing only Test 1 means decorative, not conceptual: exclude.
 | `voice` | `AUTHOR` · actor ID | Whose metaphor this is |
 | `irony` | `yes` · empty | 0.5 |
 
-Universal columns as in core §4. Useful notes: `marker: как`, `allusion: <source>`, `target inferred from topic`, `candidate domain: X`, `lookup`, `identification`, `hedge` (§2), `field term` (3.2).
+Universal columns as in core §4. Useful notes: `marker: как`, `allusion: <source>`, `target inferred from topic`, `candidate domain: X`, `lookup`, `identification`, `hedge` (§2), `field term` (3.2), `brand name` (names of models and products, `metaphor/lookup-ai-discourse.md`).
 
 ### 7. Hard cases and checks
 
@@ -226,7 +226,7 @@ OPEN QUESTIONS: …
 
 **Interpretation rules** (core §9 plus): a conceptual metaphor, frame or scenario spanning rows needs more than one linguistic form motivated by the same idea and co-occurrence evidence, not consistency alone (Charteris-Black 2004: 38; Low & Todd 2010: 224–225; Musolff 2016: 15–16). Evidence for persuasive or ideological function comes from the text (distribution, voice, evaluation, salience), not from the analyst's intuition (Charteris-Black 2004: 39). Say what the metaphor does *not* transfer from its source (ibid.: 42).
 
-Run `scripts/cm_summary.py` from this skill's folder. Do not retype it.
+Run `scripts/cm_summary.py` from this skill's folder. Do not retype it. Rows whose notes begin with `brand name` are printed apart and are not in its counts; in DOMAINS name them as names, not as evidence for a domain.
 
 ### 10. Language notes
 

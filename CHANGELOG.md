@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 — 2026-12-11
+
+- Conceptual metaphor, AI lookup pack (`metaphor/lookup-ai-discourse.md`): names of models and products (Gemini, Opus, Sol…) are coded with `uncertain=inclusion` and notes beginning with `brand name`. `cm_summary.py` lists these rows apart and leaves them out of the domain and macro profiles, chains, density windows, lemma lists and the domain ranking: on a short text a few names could move the leading domain and the densest stretches.
+- No other module changed. The editions without the metaphor module have the same content as in 1.0.0.
+
+Version 1.0.1 corresponds to internal build 3.6.4.
+
 ## 1.0.0 — 2026-12-09
 
 First public release.

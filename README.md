@@ -4,7 +4,7 @@
 
 **Skills for traceable, LLM-assisted CDA, conceptual metaphor and narrative analysis.**
 
-Version 1.0, 9 December 2026.
+Version 1.0.1, 11 December 2026.
 
 ## Overview
 
@@ -123,7 +123,7 @@ English and Russian only, for now. Write to me at skillsfeedback@auctor.ink and 
 
 *Reading, protocolized* © 2026 Yury Sorochkin. It is licensed under CC BY-NC 4.0 (Creative Commons Attribution-NonCommercial 4.0 International; the full text is in `LICENSE`): you may use, share and adapt it for non-commercial purposes, with attribution. The reports and tables you produce with it are yours. For commercial use, write to halfofthesky@gmail.com.
 
-To cite: Sorochkin, Y. (2026). *Reading, protocolized: Skills for traceable, LLM-assisted CDA, conceptual metaphor and narrative analysis* (Version 1.0). https://github.com/Halfofthesky/reading-protocolized
+To cite: Sorochkin, Y. (2026). *Reading, protocolized: Skills for traceable, LLM-assisted CDA, conceptual metaphor and narrative analysis* (Version 1.0.1). https://github.com/Halfofthesky/reading-protocolized
 
 ---
 

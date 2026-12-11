@@ -6,6 +6,8 @@ From an earlier, corpus-specific version of this protocol (v.5.1), derived from 
 
 **Form:** v.5.1 judged conventionality by presence in standard ML vocabulary. Its value CONVENTIONAL is written `LEXICALISED` here: the run's value for an expression in common use (§6). The split into erased and conventional is the researcher's step after the run (§10). All domains exist in MD-1.
 
+**Brand names.** A name of a model or product (Gemini, Opus, Sol) gets a row only as a metaphorical name (index §3.4, item 5): one row per name per text, `uncertain=inclusion`, notes beginning with `brand name`, in English whatever the language of the report. `cm_summary.py` lists these rows apart and leaves them out of the domain and macro profiles, chains, density windows, lemma lists and the domain ranking: on a short text a few names can move the leader.
+
 | Lemma | Verdict | Target | Domain | Form | Note |
 |---|---|---|---|---|---|
 | hallucination | IN | ERROR | PSYCHIATRY | LEXICALISED | Paradigm case |
@@ -86,4 +88,4 @@ From an earlier, corpus-specific version of this protocol (v.5.1), derived from 
 | debugging | OUT | — | — | — | Lexicalized; insect etymology inert |
 | Turing test | OUT | — | — | — | Proper name |
 | paradigm shift | OUT | — | — | — | Philosophy-of-science term used in home sense |
-| baseline model names (Llama, Falcon, Gemini...) | IN | MODEL | per name (BIOLOGY etc.) | LEXICALISED | One row per name per document |
+| names of models and products (Llama, Falcon, Gemini, Opus...) | IN | MODEL | per name (BIOLOGY etc.) | LEXICALISED | One row per name per document; uncertain=inclusion; notes begin with `brand name` |

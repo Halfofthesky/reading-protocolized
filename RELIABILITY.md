@@ -32,7 +32,7 @@ Two runs of a module can differ in two ways: in which passages they code, and in
 
 Agreement between runs shows that a result is stable, not that it is right: two runs, or two models, can make the same mistake.
 
-Version 1.0 of the skill is pre-release 3.6.3. Several modules were tested on earlier pre-releases, and their rules have changed since; the version of each test is given.
+Version 1.0 of the skill is pre-release 3.6.3; version 1.0.1 (pre-release 3.6.4) changes only how the metaphor module counts names of models and products, so the figures below hold for it too. Several modules were tested on earlier pre-releases, and their rules have changed since; the version of each test is given.
 
 | Module | Compared | Text | Tested on | Same places found | Coded the same | Where the runs differed |
 |---|---|---|---|---|---|---|
