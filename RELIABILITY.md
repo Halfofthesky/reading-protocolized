@@ -25,3 +25,27 @@ The table says, for each module, what held from run to run in my tests and what 
 2. SACT, TR, AP, DHA, LW and CM were compared across two models (Claude Opus 5.5 and GPT Sol 6). SA, LG, SPR, FOC and GEN were compared only between runs of Claude; how they behave on other models is not yet known.
 3. The texts were Russian and English; the two-model tests of the critical discourse analysis modules ran on one Russian text, and the English negation markers of AP were tested on one short English text.
 4. The tests are still small: they show how the analysis behaves on the texts tested, and on texts of another kind the results may differ. Where your argument rests on an observation, run the text twice and compare the results: the skill has a 'reliability check' mode for this.
+
+## Figures
+
+Two runs of a module can differ in two ways: in which passages they code, and in how they code the passages both of them found. The table gives the first as the share of rows found by both runs (Jaccard, from 0 to 1) and the second as Cohen's κ on those rows (Krippendorff's α where marked). As a rough guide, κ above 0.8 is usually read as good agreement and 0.6–0.8 as acceptable. In most modules the runs agree more on how to code than on what to code.
+
+Agreement between runs shows that a result is stable, not that it is right: two runs, or two models, can make the same mistake.
+
+Version 1.0 of the skill is pre-release 3.6.3. Several modules were tested on earlier pre-releases, and their rules have changed since; the version of each test is given.
+
+| Module | Compared | Text | Tested on | Same places found | Coded the same | Where the runs differed |
+|---|---|---|---|---|---|---|
+| SA | two runs of Claude Opus 5.5 | Marx, speech on free trade (Russian), part I, 92 sentences | 2.1 | 0.92 | actor κ 0.98; role κ 0.95 | whether an actor named through a relation noun is included, κ 0.47 (a rule added after the test) |
+| LG | two runs of Claude Opus 5.5 | the same | 2.1 | 0.75 | practice κ 0.95; direction κ 0.92; category κ 0.79 | whether a move is the author's own or one the author cites to refute, κ 0.50 (rule changed after the test) |
+| SACT | Claude Opus 5.5 and GPT Sol 6, one run each | Marx, speech on free trade (Russian) | 3.6.1 | 0.68 | human doer or none κ 0.77 (88.6% of 167 rows) | the four agency codes, κ 0.56; `abstraction`, κ 0.36; on 30 hard sentences (3.6.2) a human doer or none, κ 0.37 |
+| TR | Claude Opus 5.5 and GPT Sol 6 | the same | 3.6.1 | 0.79 | process, voice, first participant κ 0.85–0.89 | the second participant's role, κ 0.65 |
+| AP, Engagement | Claude Opus 5.5 and GPT Sol 6 | the same | 3.6.1 | 0.58 | markers both runs found κ 0.96 | which negations count as denials (23 rows against 11); bare sentences (38 and 54 of 105) |
+| AP, Engagement (English) | Claude Opus 5.5 and GPT Sol 6 | H. C. Carey, *The Harmony of Interests* (1851), 42 sentences | 3.6.3 | 0.79 | κ 0.86 | two of nine negations; the test is small |
+| AP, Attitude | Claude Opus 5.5 and GPT Sol 6 | Marx, speech on free trade (Russian) | 3.6.1 | 0.51 | polarity κ 0.86 | how evaluation is realised, its strength and its target, κ 0.41–0.63 |
+| DHA | Claude Opus 5.5 and GPT Sol 6 | the same | 3.6.1 | 0.47 | positive or negative presentation κ 0.82; the order of strategies the same | the leading topos |
+| SPR | two runs of Claude Sonnet 5.5 | a memoir (Russian) | 3.3 | 0.94 | form of speech presentation κ 0.91 | — |
+| FOC | two runs of Claude Sonnet 5.5 | the same | 3.3 | 0.67 | temporal plane κ 0.65 | ideological plane, κ 0.51: the position of others in retold speech |
+| GEN | Claude Opus and Claude Sonnet | Chekhov, "The Student" (Russian) | narrative 1 | segments 0.29 | sentence by sentence: level α 0.96, anachrony α 0.93, scene/summary α 0.81 | episode boundaries |
+| LW | two runs of one model, one of another | a personal narrative (Russian) | 3.5 | 0.66 (0.96 allowing for different boundaries) | within one model: section κ 0.45, device κ 0.50 | between models: section κ 0.21 and 0.36; whether the story has one resolution or two |
+| CM | three runs, two models | one argumentative text; two more texts, one run per model | 3.4–3.5 | 0.54 and 0.72 (the two further texts) | in all three runs: the leading source domain, four of the top five, the five main targets and their order | conventionality of a metaphor, κ 0.41 and 0.47; the target of a single row (58%); the number of rows (78 to 124) |
