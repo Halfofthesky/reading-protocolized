@@ -12,7 +12,7 @@ Version 1.0, 9 December 2026.
 
 ## Who it is for
 
-The skills are meant for researchers who need to describe a text, or a small group of texts, systematically, matching each observation to the source. In media studies and propaganda analysis, these methods are used to examine how social actors and actions are represented, how practices are legitimated, and which discursive strategies are at work in news, speeches or official documents. In literary studies, the objects of analysis are speech and thought presentation, the organisation of point of view and narrative time in fiction. In sociology and oral history, they are the structure of personal narrative and the ways participants in events are named (in interviews and memoirs). In political linguistics and the history of ideas, the analysis turns to the conceptual metaphors through which a text describes, for instance, the economy, the state, science or technology.
+The skills are meant for researchers who need to describe a text, or a group of texts, systematically, matching each observation to the source. In media studies and propaganda analysis, these methods are used to examine how social actors and actions are represented, how practices are legitimated, and which discursive strategies are at work in news, speeches or official documents. In literary studies, the objects of analysis are speech and thought presentation, the organisation of point of view and narrative time in fiction. In sociology and oral history, they are the structure of personal narrative and the ways participants in events are named (in interviews and memoirs). In political linguistics and the history of ideas, the analysis turns to the conceptual metaphors through which a text describes, for instance, the economy, the state, science or technology.
 
 This README does not explain the methods themselves: I assume you know them. The literature for each method is collected in [BIBLIOGRAPHY](BIBLIOGRAPHY.md). The methods are set out in full — category definitions, coding rules and the sequence of steps for each module — in the skill's own files: in the folders `cda/`, `narrative/` and `metaphor/` (one file per module); the general coding rules are in `protocol/core.md`, and the workflow is in `SKILL.md`. These are ordinary Markdown files written in natural language (English): open these files to read the full instructions the skills follow.¹
 
@@ -113,7 +113,7 @@ The literature for all three methods is in [BIBLIOGRAPHY](BIBLIOGRAPHY.md).
 
 ## How far you can trust the analysis
 
-In most cases, all three methods provide a reliable overall picture. Details — rare phenomena, episode boundaries, single cases, implied meanings — need separate attention and checking. For a more detailed picture of reliability, module by module, see [RELIABILITY](RELIABILITY.md).
+On the texts tested, all three methods in most cases give a stable overall picture: rerun, the main findings hold. Details — rare phenomena, episode boundaries, single cases, implied meanings — need separate attention and checking. For a more detailed picture of reliability, module by module, see [RELIABILITY](RELIABILITY.md).
 
 ## Languages
 
@@ -127,4 +127,4 @@ To cite: Sorochkin, Y. (2026). *Reading, protocolized: Skills for traceable, LLM
 
 ---
 
-*Reading, protocolized.* _Showing How Texts Work_
+*Reading, protocolized.* _Distant Close Reading: How Texts Work_
